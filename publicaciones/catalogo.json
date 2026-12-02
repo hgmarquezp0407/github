@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cloudflare-r2",
+    "nombre": "Cloudflare R2 cero costo por egress",
+    "proveedor": "Cloudflare",
+    "categoria": "Almacenamiento",
+    "imagen_svg": "cloudflare-r2.svg",
+    "sin_tarjeta": true,
+    "always_free": true,
+    "creditos": false,
+    "etiquetas": ["S3 compatible", "10GB gratis", "Sin egress"],
+    "resumen": "Ideal para aplicaciones web y serverless. Almacenamiento de objetos compatible con S3, sin costo por transferencia de salida.",
+    "poc_adjuntas": 2,
+    "fecha_verificacion": "2026-11-20"
+  }
+]

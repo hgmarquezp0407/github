@@ -1,0 +1,26 @@
+{
+  "id": "cloudflare-r2",
+  "nombre": "Cloudflare R2",
+  "proveedor": "Cloudflare",
+  "url_oficial": "https://developers.cloudflare.com/r2/",
+  "descripcion_completa": "Cloudflare R2 es almacenamiento de objetos compatible con la API de S3. Permite servir y procesar datos sin cargos por transferencia de salida, lo que resulta útil para aplicaciones web y arquitecturas serverless. Revisa la documentación oficial para conocer los límites y condiciones vigentes de la capa gratuita.",
+  "limites_clave": [
+    "10 GB de almacenamiento estándar al mes",
+    "10 millones de lecturas (Class B) al mes",
+    "0 costo por transferencia de salida (egress)"
+  ],
+  "pocs": [
+    {
+      "titulo": "Widget Card estático consumiendo JSON desde R2",
+      "descripcion": "Implementación serverless con Cloudflare Pages y R2.",
+      "github_url": "https://github.com/usuario/poc-cloudflare-r2",
+      "fecha": "2026-11-20"
+    },
+    {
+      "titulo": "Catálogo estático con archivos JSON independientes",
+      "descripcion": "Carga de metadatos desde un índice y detalles bajo demanda.",
+      "github_url": "https://github.com/usuario/poc-cloudflare-r2-catalog",
+      "fecha": "2026-11-20"
+    }
+  ]
+}
