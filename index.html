@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b10">
+    <meta name="description" content="Directorio técnico de servicios Cloud Free Tier validados con pruebas de concepto.">
+    <meta property="og:site_name" content="FreeStack0x">
+    <meta property="og:title" content="FreeStack0x — Cloud Free Tier, probado">
+    <meta property="og:description" content="Explora servicios cloud gratuitos, sus límites y pruebas de concepto verificadas.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://freestack0x.pages.dev">
+    <meta property="og:image" content="https://freestack0x.pages.dev/og-image.png">
+    <title>FreeStack0x — Cloud Free Tier, probado</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="FreeStack0x, inicio">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="240" height="48" role="img" aria-label="FreeStack0x">
+          <defs>
+            <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#00f0ff"/>
+              <stop offset="100%" stop-color="#a855f7"/>
+            </linearGradient>
+            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="2.5" result="blur"/>
+              <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+            </filter>
+          </defs>
+          <g fill="none" stroke="url(#neonGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+            <polygon points="32,12 52,22 32,32 12,22"/>
+            <polyline points="12,32 32,42 52,32"/>
+            <polyline points="12,42 32,52 52,42"/>
+          </g>
+          <text x="68" y="40" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="26" fill="#ffffff" letter-spacing="-0.5">
+            FreeStack<tspan fill="url(#neonGrad)" font-family="monospace">0x</tspan>
+          </text>
+        </svg>
+      </a>
+      <a class="header-link" href="https://github.com/FreeStack0x" target="_blank" rel="noopener noreferrer">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>POCs verificadas</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> CLOUD FREE TIER DIRECTORY</p>
+          <h1 id="hero-title">Servicios gratuitos<br><span>Probados por la comunidad.</span></h1>
+          <p class="hero-description">Un catálogo técnico de servicios cloud gratuitos, con límites claros y pruebas de concepto que puedes replicar.</p>
+        </div>
+        <div class="hero-aside" aria-label="Información del catálogo">
+          <span class="aside-label">RECURSOS CURADOS</span>
+          <span class="aside-value">FREE<span class="neon-text">/</span>VERIFIED</span>
+          <span class="aside-caption">Sin humo. Solo documentación y POCs.</span>
+        </div>
+      </section>
+
+      <section class="catalog-section" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EXPLORA EL STACK</p>
+            <h2 id="catalog-title">Servicios cloud <span class="muted-heading">gratuitos</span></h2>
+          </div>
+          <p class="catalog-count" id="result-count" aria-live="polite">Cargando catálogo…</p>
+        </div>
+
+        <div class="catalog-controls">
+          <label class="search-box" for="catalog-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="catalog-search" type="search" placeholder="Buscar servicio, proveedor, categoría…" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="filter-switches" role="group" aria-label="Filtros del catálogo">
+            <button class="filter-switch" type="button" data-filter="always_free" aria-pressed="false">Always Free</button>
+            <button class="filter-switch" type="button" data-filter="sin_tarjeta" aria-pressed="false">Sin tarjeta</button>
+            <button class="filter-switch" type="button" data-filter="creditos" aria-pressed="false">Créditos</button>
+          </div>
+        </div>
+
+        <div class="card-grid" id="card-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">⌕</span>
+          <h3>No encontramos resultados</h3>
+          <p>Prueba otra búsqueda o desactiva alguno de los filtros.</p>
+          <button class="text-button" id="clear-filters" type="button">Limpiar búsqueda y filtros</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="current-year"></span> FreeStack0x</span>
+      <span>Hecho para construir más con menos <span class="footer-spark">✳</span></span>
+    </footer>
+
+    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Cerrar detalle">×</button>
+        <div class="dialog-content" id="dialog-content"></div>
+      </div>
+    </dialog>
+  </body>
+</html>
